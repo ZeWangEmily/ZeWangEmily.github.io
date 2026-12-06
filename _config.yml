@@ -92,6 +92,7 @@ encoding: utf-8 # Make sure the encoding is right
 lang: en-GB # Set the site language
 title: "Ze (Emily) Wang" # Site name or title, also used in jekyll-seo-tag
 #logo: # Site logo, also used in jekyll-seo-tag
+tagline: "PhD Candidate in Economics, University of Tokyo"
 description: "Personal website of Ze Wang, also known as Emily Wang, a PhD student in economics at the University of Tokyo."
 url: "https://zewangemily.github.io"
 baseurl: ""
